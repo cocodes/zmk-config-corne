@@ -1,7 +1,8 @@
 # Orca-style Linux layout for Corne
 
 Target: a 42-key Corne with nice!nano v2 controllers. Firmware is ZMK v0.3.0,
-pinned in `config/west.yml` so the existing board/shield names stay reproducible.
+pinned in `config/west.yml` and the GitHub build workflow so the existing
+board/shield names and build automation stay compatible and reproducible.
 `build.yaml` builds left, right, and optional settings-reset firmware.
 
 This layout uses the Keychron Orca Echo international-edition typing area,
