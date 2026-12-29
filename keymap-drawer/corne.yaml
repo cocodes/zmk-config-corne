@@ -1,103 +1,133 @@
 layout: {zmk_keyboard: corne}
 layers:
-  Linux:
-  - [ESC, Q, W, E, R, T, Y, U, I, O, P, BSPC]
-  - [TAB, A, S, D, F, G, H, J, K, L, ;, ENTER]
-  - [LSHFT, Z, X, C, V, B, N, M, ',', ., /, '-']
-  - [LCTRL, Symbols, NavNum, SPACE, LGUI, LALT]
+  Linux: [ESC, Q, W, E, R, T, Y, U, I, O, P, BSPC, TAB, A, S, D, F, G, H, J, K, L, ;, ENTER, LSHFT, Z, X, C, V, B, N, M, ',', ., /, '-', LCTRL, Symbols, NavNum, SPACE,
+    LGUI, LALT]
   NavNum:
-  - - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - UP
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - '7'
-    - '8'
-    - '9'
-    - {t: ▽, type: trans}
-    - DEL
-  - - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - LEFT
-    - DOWN
-    - RIGHT
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - '4'
-    - '5'
-    - '6'
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-  - - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - HOME
-    - PG DN
-    - PG UP
-    - END
-    - {t: ▽, type: trans}
-    - '1'
-    - '2'
-    - '3'
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-  - - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {type: held}
-    - '0'
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - UP
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '7'
+  - '8'
+  - '9'
+  - {t: ▽, type: trans}
+  - DEL
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - LEFT
+  - DOWN
+  - RIGHT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '4'
+  - '5'
+  - '6'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - HOME
+  - PG DN
+  - PG UP
+  - END
+  - {t: ▽, type: trans}
+  - '1'
+  - '2'
+  - '3'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - '0'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Symbols:
-  - ['`', '!', '@', '#', $, '%', ^, '&', '*', (, ), DEL]
-  - - {t: ▽, type: trans}
-    - \
-    - '|'
-    - <
-    - '>'
-    - '='
-    - +
-    - '-'
-    - _
-    - '['
-    - ']'
-    - {t: ▽, type: trans}
-  - - {t: ▽, type: trans}
-    - ''''
-    - '"'
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - '{'
-    - '}'
-    - '~'
-  - - {t: ▽, type: trans}
-    - {type: held}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
+  - '`'
+  - '!'
+  - '@'
+  - '#'
+  - $
+  - '%'
+  - ^
+  - '&'
+  - '*'
+  - (
+  - )
+  - DEL
+  - {t: ▽, type: trans}
+  - \
+  - '|'
+  - <
+  - '>'
+  - '='
+  - +
+  - '-'
+  - _
+  - '['
+  - ']'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ''''
+  - '"'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '{'
+  - '}'
+  - '~'
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Utility:
-  - [F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12]
-  - - ''
-    - {t: BT, h: '0'}
-    - {t: BT, h: '1'}
-    - {t: BT, h: '2'}
-    - {t: BT, h: '3'}
-    - {t: BT, h: '4'}
-    - PREV
-    - PLAY PAUSE
-    - NEXT
-    - MUTE
-    - VOL DN
-    - VOL UP
-  - ['&bootloader', '', OUT USB, OUT BLE, EP ON, EP OFF, '', '', '', '', '', BT CLR]
-  - - {t: ▽, type: trans}
-    - {type: held}
-    - {type: held}
-    - SPACE
-    - {t: ▽, type: trans}
-    - {t: ▽, type: trans}
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - F11
+  - F12
+  - ''
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3'}
+  - {t: BT, h: '4'}
+  - PREV
+  - PLAY PAUSE
+  - NEXT
+  - MUTE
+  - VOL DN
+  - VOL UP
+  - '&bootloader'
+  - ''
+  - OUT USB
+  - OUT BLE
+  - EP ON
+  - EP OFF
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - BT CLR
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
+  - SPACE
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
