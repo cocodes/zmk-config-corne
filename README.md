@@ -1,5 +1,15 @@
 # Corne ZMK config
 
+## Linux / Orca Echo practice layout
+
+The current keymap is a Linux-first Orca Echo-inspired layout for a 42-key Corne
+with **nice!nano v2** controllers. See [the layout and flashing guide](docs/orca-linux.md)
+for all four layers, build instructions, and Bluetooth controls.
+
+![Linux Orca-style Corne keymap](keymap-drawer/corne.svg)
+
+The hardware notes below are inherited from the original configuration.
+
 ## Resources
 - [Default corne config](https://github.com/zmkfirmware/zmk/blob/main/app/boards/shields/corne/corne.conf)
 - [Corne Cherry v3 build guide](https://github.com/foostan/crkbd/blob/main/corne-cherry/doc/v3/buildguide_en.md)
